@@ -54,4 +54,4 @@ Open to work: Web Design · Full Stack
 
 [Eduhz.7x@gmail.com](mailto:Eduhz.7x@gmail.com) · [LinkedIn](https://linkedin.com/in/eduardolima4771/)
 
-<sub>Artwork generated locally from code. Type: Geist, SIL Open Font License 1.1.</sub>
+<sub>Artwork generated locally from code. Type: Archivo, Geist and Geist Mono, SIL Open Font License 1.1.</sub>

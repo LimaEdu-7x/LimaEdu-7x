@@ -54,4 +54,4 @@ Disponível para trabalho: Web Design · Full Stack
 
 [Eduhz.7x@gmail.com](mailto:Eduhz.7x@gmail.com) · [LinkedIn](https://linkedin.com/in/eduardolima4771/)
 
-<sub>Artes geradas localmente por código. Fonte: Geist, SIL Open Font License 1.1.</sub>
+<sub>Artes geradas localmente por código. Fontes: Archivo, Geist e Geist Mono, SIL Open Font License 1.1.</sub>
