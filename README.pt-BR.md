@@ -5,8 +5,8 @@
   <img alt="Eduardo Lima, Rio de Janeiro, Brasil. Web Designer e desenvolvedor Full Stack que cria ferramentas rápidas e polidas com agentes de IA." src="assets/hero-pt-light.svg" width="100%">
 </picture>
 
-**Eduardo Lima** · Rio de Janeiro, Brasil
-Web Designer e desenvolvedor Full Stack que cria ferramentas rápidas e polidas com agentes de IA.
+**Eduardo Lima** · Rio de Janeiro, Brasil<br>
+Web Designer e desenvolvedor Full Stack que cria ferramentas rápidas e polidas com agentes de IA.<br>
 Disponível para trabalho: Web Design · Full Stack
 
 ## Projetos

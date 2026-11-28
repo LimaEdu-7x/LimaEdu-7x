@@ -5,8 +5,8 @@
   <img alt="Eduardo Lima, Rio de Janeiro, Brasil. Web Designer &amp; Full Stack developer building fast, polished tools with AI agents." src="assets/hero-light.svg" width="100%">
 </picture>
 
-**Eduardo Lima** · Rio de Janeiro, Brasil
-Web Designer & Full Stack developer building fast, polished tools with AI agents.
+**Eduardo Lima** · Rio de Janeiro, Brasil<br>
+Web Designer & Full Stack developer building fast, polished tools with AI agents.<br>
 Open to work: Web Design · Full Stack
 
 ## Projects
